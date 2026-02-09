@@ -1,0 +1,67 @@
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  font-weight: bold;
+  color: #3a2a2a;
+  background: #f6d6df; /* soft blush pink */
+}
+
+header {
+  background: #f1b7c4; /* warm rose */
+  border-bottom: #8b3a62 3px solid;
+  margin: 20px;
+  padding: 0px 15px;
+}
+
+h1#heading {
+  color: #8b3a62; /* deep rose / berry */
+  font-size: 2.5em;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+}
+
+section {
+  margin: 0px 10px 15px 10px;
+  padding: 10px;
+  background: #fdecef; /* very soft pink */
+}
+
+section h3 {
+  color: #b24c74; /* dusty rose */
+  font-weight: bold;
+  font-size: large;
+}
+
+section h4 {
+  color: #6a1f3b; /* deep mauve */
+  font-family: Arial, Helvetica, sans-serif;
+  border: 1px solid #8b3a62;
+  padding: 5px;
+  background-color: #fff0f4; /* pale pink */
+}
+
+#part8-p {
+  color: #c2185b; /* raspberry */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  line-height: 1.5em;
+}
+
+p {
+  text-size-adjust: 90%;
+}
+
+.head-text-dark {
+  color: #b24c74; /* accent rose */
+  font-weight: bold;
+  font-size: large;
+}
+
+footer {
+  padding: 20px 5px;
+  color: #fff0f4;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  background: #8b3a62; /* deep rose footer */
+}
